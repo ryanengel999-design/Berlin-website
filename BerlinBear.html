@@ -1,0 +1,2167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berlin Bear – Restaurant & Bar | Ruimsig, Gauteng</title>
+  <meta name="description" content="Berlin Bear Restaurant & Bar — untamed flavours in Ruimsig Country Estate, Gauteng. Book a table, hire the Lapa, or join us for Thursday Quiz Night or Sunday Carvery.">
+  <meta property="og:title" content="Berlin Bear – Restaurant & Bar">
+  <meta property="og:description" content="Berlin Bear Restaurant & Bar — untamed flavours in Ruimsig Country Estate, Gauteng. Book a table, hire the Lapa, or join us for Thursday Quiz Night or Sunday Carvery.">
+  <meta property="og:image" content="./BB1.avif">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0e0c0a">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,600&family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: 'Gotham Ultra';
+      src: url('./Gotham-Ultra.woff') format('woff');
+      font-weight: 900;
+    }
+
+    /* ── PALETTE ──────────────────────────────────
+       --ink:    #0e0c0a  near-black base
+       --dark:   #1c1510  rich dark brown sections
+       --mid:    #2e2318  medium brown accents
+        --cream:  #faf7f2  warm white — primary section bg
+       --parchment: #f0e8da warm parchment — secondary section bg
+       --pink:   #de198e  brand accent (CTAs only)
+       --gold:   #c9973a  headlines & ornaments
+       --goldlt: #eab371  lighter gold for text on dark
+    ─────────────────────────────────────────────── */
+
+    :root {
+      --ink: #0e0c0a;
+      --dark: #1c1510;
+      --mid: #2e2318;
+      --cream: #faf7f2;
+      --parchment: #f0e8da;
+      --pink: #de198e;
+      --gold: #c9973a;
+      --goldlt: #eab371;
+    }
+
+    html { scroll-behavior: smooth; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 400;
+      color: var(--ink);
+      background: var(--cream);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .playfair {
+      font-family: 'Playfair Display', Georgia, serif;
+      letter-spacing: 0.02em;
+    }
+
+    .label {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    /* ── BUTTONS ── */
+    .btn-pink {
+      display: inline-block;
+      background: var(--pink);
+      color: #fff;
+      padding: 13px 32px;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background 0.25s;
+    }
+    .btn-pink:hover { background: #bc1278; }
+
+    .btn-gold {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      padding: 13px 32px;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background 0.25s;
+    }
+    .btn-gold:hover { background: #a67d2c; }
+
+    .btn-ghost {
+      display: inline-block;
+      border: 1.5px solid rgba(255,255,255,0.6);
+      color: #fff;
+      padding: 12px 30px;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.25s;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.12); }
+
+    .btn-outline-gold {
+      display: inline-block;
+      border: 1.5px solid var(--gold);
+      color: var(--gold);
+      padding: 12px 30px;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.25s;
+    }
+    .btn-outline-gold:hover { background: var(--gold); color: #fff; }
+
+    /* ── NAV ── */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      padding: 18px 52px;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, transparent 100%);
+      transition: background 0.35s ease, backdrop-filter 0.35s ease,
+                  border-color 0.35s ease, padding 0.35s ease,
+                  box-shadow 0.35s ease;
+    }
+    .nav-links { display: flex; gap: 30px; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.88);
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--goldlt); }
+
+    /* ── DIVIDER ── */
+    .ornament {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      justify-content: center;
+      margin: 18px 0;
+    }
+    .ornament::before, .ornament::after {
+      content: '';
+      flex: 1;
+      max-width: 80px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.5;
+    }
+    .ornament-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; }
+
+    /* ── PRICE CARDS ── */
+    .price-card {
+      background: var(--parchment);
+      border-top: 3px solid var(--gold);
+      padding: 32px 28px;
+    }
+    .price-card h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-family: 'Josefin Sans', sans-serif;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+    .price-row:last-child { border-bottom: none; }
+    .price-row .amount { font-weight: 700; color: var(--gold); }
+
+    /* ── HOURS ── */
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      font-size: 14px;
+      font-family: 'Josefin Sans', sans-serif;
+    }
+    .hours-row:last-child { border-bottom: none; }
+
+    /* ── FORM ── */
+    .form-field { margin-bottom: 18px; }
+    .form-field label {
+      display: block;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 7px;
+    }
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #fff;
+      padding: 12px 16px;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 14px;
+      outline: none;
+      transition: border 0.2s;
+    }
+    .form-field input::placeholder,
+    .form-field textarea::placeholder { color: rgba(255,255,255,0.3); }
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus { border-color: var(--pink); }
+    .form-field select option { background: var(--dark); color: #fff; }
+
+    img { display: block; }
+    a { text-decoration: none; }
+
+    /* ── SECTION SEPARATION ── */
+    section + section {
+      border-top: 1px solid rgba(14,12,10,0.07);
+    }
+
+    /* ── HERO ANIMATIONS (ported from AnimatedGroup / framer-motion) ── */
+    @keyframes heroBlurIn {
+      from { opacity: 0; filter: blur(4px); transform: translateY(10px); }
+      to   { opacity: 1; filter: blur(0px); transform: translateY(0);    }
+    }
+    @keyframes heroBadgeIn {
+      from { opacity: 0; filter: blur(4px); transform: translateY(-6px) scale(0.97); }
+      to   { opacity: 1; filter: blur(0);   transform: translateY(0)     scale(1);   }
+    }
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0);    }
+    }
+    @keyframes bgDrift {
+      0%   { transform: scale(1.04) translateY(0); }
+      100% { transform: scale(1)    translateY(-8px); }
+    }
+    @keyframes shimmer {
+      0%   { background-position: -200% center; }
+      100% { background-position:  200% center; }
+    }
+
+    @keyframes waPulse {
+      0%   { box-shadow: 0 0 0 0 rgba(37,211,102,0.55); }
+      70%  { box-shadow: 0 0 0 14px rgba(37,211,102,0); }
+      100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+    }
+
+    /* Staggered hero children — longer, spring-like easing (commerce-hero inspired) */
+    .hero-anim { opacity: 0; animation-fill-mode: forwards; will-change: opacity, transform; }
+    .hero-anim.a1 { animation: heroBadgeIn 0.9s 0.15s forwards cubic-bezier(0.22,1,0.36,1); }
+    .hero-anim.a2 { animation: heroFadeUp  0.9s 0.35s forwards cubic-bezier(0.22,1,0.36,1); }
+    .hero-anim.a3 { animation: heroFadeUp  1.0s 0.52s forwards cubic-bezier(0.22,1,0.36,1); }
+    .hero-anim.a4 { animation: heroFadeUp  0.9s 0.70s forwards cubic-bezier(0.22,1,0.36,1); }
+    .hero-anim.a5 { animation: heroFadeUp  0.9s 0.85s forwards cubic-bezier(0.22,1,0.36,1); }
+    .hero-anim.a6 { animation: heroFadeUp  0.8s 1.00s forwards cubic-bezier(0.22,1,0.36,1); }
+
+    /* Announcement badge */
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-top-color: rgba(255,255,255,0.28);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 6px 8px 6px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.25s, border-color 0.25s;
+      text-decoration: none;
+    }
+    .hero-badge:hover { background: rgba(255,255,255,0.13); border-color: rgba(255,255,255,0.3); }
+    .hero-badge-text { font-family: 'Josefin Sans', sans-serif; font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.88); letter-spacing: 0.06em; }
+    .hero-badge-sep  { width: 1px; height: 16px; background: rgba(255,255,255,0.25); }
+    .hero-badge-icon {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: rgba(255,255,255,0.12);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+      transition: background 0.25s;
+    }
+    .hero-badge:hover .hero-badge-icon { background: rgba(255,255,255,0.2); }
+    .hero-badge-icon svg { width: 12px; height: 12px; color: #fff; }
+
+    /* Navbar scroll state — full-width frosted bar, no shrinking pill */
+    .navbar.scrolled {
+      background: rgba(14,12,10,0.82) !important;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      padding-top: 12px !important;
+      padding-bottom: 12px !important;
+      box-shadow: 0 4px 32px rgba(0,0,0,0.28);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    /* ── BOOKING MODAL — FeatureCard-inspired animations ── */
+    @keyframes bookingGlow {
+      0%, 100% { transform: scale(1);    opacity: 0.45; }
+      50%       { transform: scale(1.18); opacity: 0.8;  }
+    }
+    @keyframes borderSpin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes shimmerBtn {
+      0%   { background-position: -200% center; }
+      100% { background-position:  200% center; }
+    }
+    .booking-glow {
+      position: absolute;
+      inset: -40px;
+      border-radius: 24px;
+      background: radial-gradient(ellipse at 50% 50%, rgba(222,25,142,0.45) 0%, transparent 70%);
+      animation: bookingGlow 5s ease-in-out infinite;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .booking-spin-wrap {
+      position: absolute;
+      inset: -1px;
+      border-radius: 16px;
+      overflow: hidden;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .booking-spin-inner {
+      position: absolute;
+      top: 50%; left: 50%;
+      width: 200%; height: 200%;
+      transform: translate(-50%,-50%) rotate(0deg);
+      background-image: radial-gradient(at 88% 40%, #1c1510 0px, transparent 85%),
+                        radial-gradient(at 14% 26%, #1c1510 0px, transparent 85%),
+                        radial-gradient(at 0%  64%, #de198e 0px, transparent 85%),
+                        radial-gradient(at 41% 94%, #f060b0 0px, transparent 85%),
+                        radial-gradient(at 100% 99%, #bc1278 0px, transparent 85%);
+      animation: borderSpin 10s linear infinite;
+    }
+    .booking-content {
+      position: relative;
+      z-index: 1;
+      background: #100e0c;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+    .booking-check {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: var(--pink);
+      flex-shrink: 0;
+    }
+    .btn-booking-submit {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      cursor: pointer;
+      border-radius: 8px;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #fff;
+      background: linear-gradient(135deg, var(--pink) 0%, #f060b0 50%, var(--pink) 100%);
+      background-size: 200% auto;
+      box-shadow: 0 4px 24px rgba(222,25,142,0.35);
+      transition: background-position 0.5s, box-shadow 0.3s;
+    }
+    .btn-booking-submit:hover {
+      background-position: right center;
+      box-shadow: 0 6px 32px rgba(222,25,142,0.55);
+    }
+
+    /* ── MOBILE NAV ── */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 6px;
+      z-index: 201;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: transform 0.32s cubic-bezier(0.16,1,0.3,1), opacity 0.2s;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      z-index: 199;
+      background: rgba(14,12,10,0.97);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-16px);
+      transition: opacity 0.38s cubic-bezier(0.16,1,0.3,1),
+                  transform 0.38s cubic-bezier(0.16,1,0.3,1);
+    }
+    .mobile-menu.open {
+      display: flex;
+      opacity: 1;
+      pointer-events: all;
+      transform: translateY(0);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .mobile-close {
+      position: absolute;
+      top: 22px; right: 22px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.6);
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s;
+    }
+    .mobile-close:hover { background: rgba(255,255,255,0.12); color: #fff; }
+    .mobile-menu nav a {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(24px, 7vw, 36px);
+      color: rgba(255,255,255,0.82);
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      padding: 12px 0;
+      text-align: center;
+      transition: color 0.2s;
+    }
+    .mobile-menu nav a:hover { color: var(--goldlt); }
+    .mobile-menu .ornament { max-width: 120px; margin: 20px auto; }
+
+    @media (max-width: 768px) {
+      .hamburger { display: flex !important; }
+      .nav-links  { display: none !important; }
+      .nav-cta    { display: none !important; }
+      .navbar { padding: 16px 24px; }
+    }
+
+    /* ── RESPONSIVE: 4-col grids → 2-col on tablet ── */
+    @media(max-width:1024px) {
+      .grid-4col { grid-template-columns:repeat(2,1fr) !important; }
+    }
+
+    /* ── RESPONSIVE: Booking modal ── */
+    @media(max-width:768px){
+      #bookingFormGrid { grid-template-columns:1fr !important; }
+      #bookingLeftPanel { display:none !important; }
+    }
+
+    /* ── RESPONSIVE: About 3-col grid ── */
+    @media(max-width:900px) {
+      .about-3col { grid-template-columns:1fr !important; }
+      .about-3col > *:nth-child(2) { order:-1; max-width:100% !important; width:100% !important; }
+    }
+
+    /* ── MOBILE RESPONSIVE ── */
+    @media (max-width: 768px) {
+
+      /* Section & footer padding */
+      section { padding-left: 16px !important; padding-right: 16px !important; }
+      footer  { padding-left: 16px !important; padding-right: 16px !important; }
+
+      /* Inner constrained containers */
+      [style*="max-width:1180px"] { padding-left: 0 !important; padding-right: 0 !important; }
+      [style*="max-width: 1180px"] { padding-left: 0 !important; padding-right: 0 !important; }
+
+      /* Hero title — scale down on mobile */
+      #hero-title { font-size: clamp(42px, 13vw, 72px) !important; }
+
+      /* All 2-col grids → single column */
+      [style*="grid-template-columns:1fr 1fr"],
+      [style*="grid-template-columns: 1fr 1fr"] {
+        grid-template-columns: 1fr !important;
+        gap: 32px !important;
+      }
+
+      /* 4-col grids → single column on mobile */
+      .grid-4col { grid-template-columns: 1fr !important; }
+
+      /* Our Spaces images — natural height on mobile */
+      .spaces-reveal img,
+      section img[style*="height:420px"] { height: 260px !important; }
+
+      /* Events cards stack */
+      #events [style*="grid-template-columns:1fr 1fr"] { grid-template-columns: 1fr !important; }
+
+      /* Contact section grid */
+      #contact [style*="grid-template-columns:1fr 1fr"] { grid-template-columns: 1fr !important; gap: 48px !important; }
+
+      /* Functions price grid */
+      #functions [style*="grid-template-columns:repeat(2,1fr)"] { grid-template-columns: 1fr !important; }
+
+      /* Gallery strip hint */
+      .gallery-strip { -webkit-overflow-scrolling: touch; }
+
+      /* Reviews grid */
+      .reviews-grid { grid-template-columns: 1fr !important; }
+
+      /* CTA bar in about section */
+      #about [style*="display:flex;align-items:center;justify-content:space-between"] {
+        flex-direction: column !important;
+        text-align: center !important;
+      }
+
+      /* Menus marquee padding */
+      [style*="padding:64px 52px"] { padding-left: 16px !important; padding-right: 16px !important; }
+      [style*="padding:96px 52px"] { padding-left: 16px !important; padding-right: 16px !important; }
+      [style*="padding:72px 52px"] { padding-left: 16px !important; padding-right: 16px !important; }
+
+      /* Spaces reveal — skip animation on mobile, show immediately */
+      .spaces-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    }
+
+    /* Ensure all images scale properly */
+    img { max-width: 100%; }
+
+    /* Radial glow overlays (from the React component's decorative divs) */
+    .hero-glow-left {
+      position: absolute; top: 0; left: 0;
+      width: 40vw; height: 100vh;
+      background: radial-gradient(ellipse at 0% 40%, rgba(222,25,142,0.12) 0%, transparent 70%);
+      pointer-events: none; z-index: 2;
+    }
+    .hero-glow-right {
+      position: absolute; top: 0; right: 0;
+      width: 40vw; height: 100vh;
+      background: radial-gradient(ellipse at 100% 60%, rgba(201,151,58,0.10) 0%, transparent 70%);
+      pointer-events: none; z-index: 2;
+    }
+  </style>
+
+  <!-- TODO: Add Google Analytics GA4 tag here -->
+  <!-- TODO: Add Meta Pixel here -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Berlin Bear Restaurant & Bar",
+    "url": "https://berlinbear.co.za",
+    "telephone": "+27607881358",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "40 Viljoen Road, Diswilmar AH, Ruimsig Country Estate",
+      "addressLocality": "Johannesburg",
+      "addressRegion": "Gauteng",
+      "addressCountry": "ZA"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday"], "opens": "10:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "09:00", "closes": "00:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday"], "opens": "09:00", "closes": "17:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════ NAVBAR ══════════════════════════════ -->
+  <nav class="navbar" id="mainNav">
+    <div class="nav-inner">
+      <img src="./BB20.png"
+           alt="Berlin Bear" style="height:56px;object-fit:contain;filter:brightness(0) invert(1) drop-shadow(0 1px 8px rgba(0,0,0,0.3));"
+           onerror="this.style.opacity='0'">
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#" onclick="openMenu('main');return false;">Menus</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#functions">Functions</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#" onclick="openBooking();return false;" class="btn-pink nav-cta" style="font-size:10px;padding:10px 20px;">Request A Table</a>
+      <!-- Hamburger (mobile only) -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════ MOBILE MENU ══════ -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation menu">
+    <button class="mobile-close" onclick="toggleMobileMenu()" aria-label="Close menu">✕</button>
+    <nav style="text-align:center;">
+      <a href="#"          onclick="toggleMobileMenu()">Home</a>
+      <a href="#about"     onclick="toggleMobileMenu()">About</a>
+      <a href="#"          onclick="toggleMobileMenu();openMenu('main');return false;">Menus</a>
+      <a href="#events"    onclick="toggleMobileMenu()">Events</a>
+      <a href="#functions" onclick="toggleMobileMenu()">Functions</a>
+      <a href="#gallery"   onclick="toggleMobileMenu()">Gallery</a>
+      <a href="#contact"   onclick="toggleMobileMenu()">Contact</a>
+    </nav>
+    <div class="ornament"><div class="ornament-dot"></div></div>
+    <a href="#" onclick="toggleMobileMenu();openBooking();return false;"
+       class="btn-pink" style="font-size:11px;padding:13px 36px;border-radius:4px;">Request A Table</a>
+  </div>
+
+  <!-- ══════════════════════════════ HERO ══════════════════════════════ -->
+  <section style="position:relative;width:100%;height:100vh;min-height:660px;overflow:hidden;">
+
+    <!-- Background image with subtle drift animation -->
+    <img id="hero-bg"
+         src="./BB1.avif"
+         alt="Berlin Bear Restaurant & Bar"
+         style="position:absolute;top:-15%;left:0;width:100%;height:130%;object-fit:cover;object-position:center 40%;will-change:transform;"
+         onerror="this.src='';this.style.background='#1c1510'">
+
+    <!-- Dark overlay gradient -->
+    <div style="position:absolute;inset:0;background:linear-gradient(170deg,rgba(14,12,10,0.68) 0%,rgba(14,12,10,0.4) 55%,rgba(14,12,10,0.65) 100%);z-index:1;"></div>
+
+    <!-- Decorative radial glows (from the React component) -->
+    <div class="hero-glow-left"></div>
+    <div class="hero-glow-right"></div>
+
+    <!-- Content -->
+    <div style="position:relative;z-index:3;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px;">
+
+      <!-- Announcement badge (from HeroSection component pill) -->
+      <a href="#events" class="hero-badge hero-anim a1" style="margin-bottom:32px;">
+        <span class="hero-badge-text">Thursday Quiz Night — Free Entry from 7pm</span>
+        <span class="hero-badge-sep"></span>
+        <span class="hero-badge-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </span>
+      </a>
+
+      <!-- "Welcome to" label -->
+      <p class="label hero-anim a2" style="color:var(--goldlt);margin-bottom:16px;opacity:0;">Welcome to</p>
+
+      <!-- Main heading -->
+      <h1 id="hero-title" class="hero-anim a3" style="font-family:'Playfair Display',Georgia,serif;font-weight:900;
+          font-size:clamp(42px,11vw,128px);color:#fff;letter-spacing:0.12em;line-height:0.92;
+          margin-bottom:24px;font-weight:900;text-transform:uppercase;opacity:0;
+          -webkit-text-stroke:1.5px rgba(255,255,255,0.85);
+          text-shadow:0 4px 60px rgba(0,0,0,0.55),0 2px 4px rgba(0,0,0,0.5);">
+        BERLIN<br>BEAR
+      </h1>
+
+      <!-- Ornament -->
+      <div class="ornament hero-anim a4" style="width:280px;opacity:0;"><div class="ornament-dot"></div></div>
+
+      <!-- Tagline & subtitle -->
+      <p class="hero-anim a4" style="font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(24px,3vw,34px);font-weight:600;color:var(--goldlt);letter-spacing:0.08em;margin-bottom:10px;margin-top:4px;opacity:0;">Untamed Flavours</p>
+      <p class="hero-anim a5" style="font-family:'Josefin Sans',sans-serif;font-size:14px;font-weight:600;color:rgba(255,255,255,0.75);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:44px;opacity:0;">A place worth hibernating at</p>
+
+      <!-- CTAs -->
+      <div class="hero-anim a6" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;opacity:0;">
+        <!-- Primary button with border wrapper (from the React component's border wrapper div) -->
+        <div style="background:rgba(255,255,255,0.08);border-radius:14px;border:1px solid rgba(255,255,255,0.14);padding:3px;">
+          <a href="#" onclick="openBooking();return false;" class="btn-pink" style="border-radius:10px;">Request A Table</a>
+        </div>
+        <a href="#" onclick="openMenu('main');return false;" class="btn-ghost" style="border-radius:10px;">View Menus</a>
+      </div>
+    </div>
+
+    <!-- Bottom fade into next section -->
+    <div style="position:absolute;bottom:0;left:0;right:0;height:120px;background:linear-gradient(to bottom,transparent,var(--cream));z-index:4;"></div>
+  </section>
+
+  <script>
+    // Navbar scroll effect (mirrors isScrolled state in HeroHeader component)
+    (function() {
+      var nav = document.getElementById('mainNav');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 60) {
+          nav.classList.add('scrolled');
+        } else {
+          nav.classList.remove('scrolled');
+        }
+      }, { passive: true });
+    })();
+  </script>
+
+  <!-- ══════════════════════════════ MARQUEE ══════════════════════════════ -->
+  <div style="overflow:hidden;white-space:nowrap;background:var(--pink);padding:18px 0;">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+      @keyframes marqueeTick { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+    </style>
+    <div style="display:inline-flex;animation:marqueeTick 30s linear infinite;">
+      <span style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:4px;color:#fff;padding-right:4px;">UNTAMED FLAVOURS ✦ A PLACE WORTH HIBERNATING AT ✦ UNTAMED FLAVOURS ✦ A PLACE WORTH HIBERNATING AT ✦ UNTAMED FLAVOURS ✦ A PLACE WORTH HIBERNATING AT ✦ UNTAMED FLAVOURS ✦ A PLACE WORTH HIBERNATING AT ✦&nbsp;&nbsp;&nbsp;</span>
+      <span style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:4px;color:#fff;padding-right:4px;">UNTAMED FLAVOURS ✦ A PLACE WORTH HIBERNATING AT ✦ UNTAMED FLAVOURS ✦ A PLACE WORTH HIBERNATING AT ✦ UNTAMED FLAVOURS ✦ A PLACE WORTH HIBERNATING AT ✦ UNTAMED FLAVOURS ✦ A PLACE WORTH HIBERNATING AT ✦&nbsp;&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════ WHY VISIT STRIP ══════════════════════════════ -->
+  <style>
+    @keyframes gradientShift {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+  <section style="
+    background: linear-gradient(-45deg, #1c1510, #2e2318, #3a2c1e, #1c1510);
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    padding: 64px 52px;
+  ">
+    <div style="max-width:1180px;margin:0 auto;">
+      <div class="grid-4col" style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid rgba(201,151,58,0.18);">
+
+        <div style="padding:36px 32px;border-right:1px solid rgba(201,151,58,0.18);text-align:center;">
+          <div style="width:48px;height:48px;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(201,151,58,0.35);border-radius:50%;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6" style="width:22px;height:22px;"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.08em;color:#fff;font-weight:400;margin-bottom:10px;">Restaurant &amp; Bar</h3>
+          <p style="font-size:13px;color:rgba(255,255,255,0.55);line-height:1.8;">Full à la carte menu, craft cocktails and a well-stocked bar. Dine in or enjoy drinks in the garden.</p>
+        </div>
+
+        <div style="padding:36px 32px;border-right:1px solid rgba(201,151,58,0.18);text-align:center;">
+          <div style="width:48px;height:48px;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(201,151,58,0.35);border-radius:50%;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6" style="width:22px;height:22px;"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.08em;color:#fff;font-weight:400;margin-bottom:10px;">The Lapa</h3>
+          <p style="font-size:13px;color:rgba(255,255,255,0.55);line-height:1.8;">Open-air entertainment space with a pool table, full bar, and room for up to 160 guests.</p>
+        </div>
+
+        <div style="padding:36px 32px;border-right:1px solid rgba(201,151,58,0.18);text-align:center;">
+          <div style="width:48px;height:48px;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(201,151,58,0.35);border-radius:50%;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6" style="width:22px;height:22px;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.08em;color:#fff;font-weight:400;margin-bottom:10px;">Weekly Events</h3>
+          <p style="font-size:13px;color:rgba(255,255,255,0.55);line-height:1.8;">Thursday Quiz Night and Sunday Carvery — something to look forward to every single week.</p>
+        </div>
+
+        <div style="padding:36px 32px;text-align:center;">
+          <div style="width:48px;height:48px;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(201,151,58,0.35);border-radius:50%;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6" style="width:22px;height:22px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.08em;color:#fff;font-weight:400;margin-bottom:10px;">Private Functions</h3>
+          <p style="font-size:13px;color:rgba(255,255,255,0.55);line-height:1.8;">From intimate dinners to 200-guest corporate events. Multiple spaces, fully catered.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ ABOUT (ported from AboutUsSection) ══════════════════════════════ -->
+  <section id="about" style="background:var(--cream);padding:96px 52px;position:relative;overflow:hidden;">
+
+    <!-- Decorative blobs (from component's absolute decorative divs) -->
+    <div style="position:absolute;top:80px;left:40px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(201,151,58,0.07),transparent 70%);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:80px;right:40px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(222,25,142,0.05),transparent 70%);pointer-events:none;"></div>
+
+    <div style="max-width:1180px;margin:0 auto;position:relative;">
+
+      <!-- Header -->
+      <div style="text-align:center;margin-bottom:16px;" class="about-reveal">
+        <p class="label" style="color:var(--gold);margin-bottom:10px;display:flex;align-items:center;gap:8px;justify-content:center;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          DISCOVER OUR STORY
+        </p>
+        <h2 style="font-size:clamp(28px,4vw,46px);color:var(--ink);font-weight:400;margin-bottom:12px;">About Us</h2>
+        <div style="width:0;height:3px;background:var(--gold);margin:0 auto;transition:width 1s ease 0.4s;" class="about-bar"></div>
+      </div>
+      <p style="text-align:center;max-width:600px;margin:20px auto 64px;font-size:15px;line-height:1.9;color:#4a3a2a;" class="about-reveal">
+        We are a passionate team dedicated to good food, great company, and warm hospitality. Nestled in Ruimsig Country Estate, Berlin Bear is where the community comes together — a place worth hibernating at.
+      </p>
+
+      <!-- 3-column grid: services left / center image / services right -->
+      <div class="about-3col" style="display:grid;grid-template-columns:1fr auto 1fr;gap:48px;align-items:start;">
+
+        <!-- LEFT services -->
+        <div style="display:flex;flex-direction:column;gap:36px;">
+          <div class="about-service about-reveal" style="transition-delay:0.1s">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+              <div style="background:rgba(201,151,58,0.12);padding:10px;border-radius:10px;color:var(--gold);flex-shrink:0;position:relative;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:20px;height:20px;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+              </div>
+              <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--ink);">Food &amp; Flavour</h3>
+            </div>
+            <p style="font-size:13px;line-height:1.8;color:#4a3a2a;padding-left:44px;">From legendary waffles to grilled meats and lapa bistro meals — every dish is made with care, using quality local ingredients.</p>
+          </div>
+          <div class="about-service about-reveal" style="transition-delay:0.2s">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+              <div style="background:rgba(201,151,58,0.12);padding:10px;border-radius:10px;color:var(--gold);flex-shrink:0;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:20px;height:20px;"><path d="M9 13h6M9 17h6M9 9h6M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+              </div>
+              <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--ink);">Bar &amp; Drinks</h3>
+            </div>
+            <p style="font-size:13px;line-height:1.8;color:#4a3a2a;padding-left:44px;">Ice-cold local beer on tap, a well-stocked bar, and drinks that keep you coming back. Always something worth raising a glass to.</p>
+          </div>
+          <div class="about-service about-reveal" style="transition-delay:0.3s">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+              <div style="background:rgba(201,151,58,0.12);padding:10px;border-radius:10px;color:var(--gold);flex-shrink:0;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:20px;height:20px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--ink);">Events &amp; Entertainment</h3>
+            </div>
+            <p style="font-size:13px;line-height:1.8;color:#4a3a2a;padding-left:44px;">Thursday quiz nights, Sunday Carvery, live music and more — there's always a reason to come in and stay awhile.</p>
+          </div>
+        </div>
+
+        <!-- CENTER image (from component's center image column) -->
+        <div style="width:280px;flex-shrink:0;position:relative;" class="about-reveal" style="transition-delay:0.2s">
+          <div style="position:absolute;inset:0;border:3px solid rgba(201,151,58,0.35);border-radius:4px;transform:translate(-10px,-10px);z-index:0;"></div>
+          <div style="position:relative;overflow:hidden;border-radius:4px;z-index:1;box-shadow:0 20px 60px rgba(14,12,10,0.2);">
+            <img src="./BB2.jpg"
+                 alt="Berlin Bear Interior"
+                 loading="lazy"
+                 style="width:280px;height:420px;object-fit:cover;object-position:center top;display:block;transition:transform 0.6s ease;"
+                 onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'"
+                 onerror="this.style.display='none';this.parentNode.style.background='#2e2318';this.parentNode.style.minHeight='200px';this.parentNode.style.display='flex';this.parentNode.style.alignItems='center';this.parentNode.style.justifyContent='center';">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,12,10,0.6) 0%,transparent 55%);"></div>
+            <div style="position:absolute;bottom:16px;left:0;right:0;text-align:center;">
+              <a href="#gallery" style="display:inline-flex;align-items:center;gap:8px;background:white;color:var(--ink);padding:8px 18px;border-radius:999px;font-size:12px;font-weight:600;font-family:'Josefin Sans',sans-serif;letter-spacing:0.08em;text-decoration:none;transition:background 0.2s;"
+                 onmouseover="this.style.background='var(--gold)';this.style.color='white'" onmouseout="this.style.background='white';this.style.color='var(--ink)'">
+                View Gallery
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:12px;height:12px;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT services -->
+        <div style="display:flex;flex-direction:column;gap:36px;">
+          <div class="about-service about-reveal" style="transition-delay:0.1s">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+              <div style="background:rgba(201,151,58,0.12);padding:10px;border-radius:10px;color:var(--gold);flex-shrink:0;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:20px;height:20px;"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+              <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--ink);">Private Functions</h3>
+            </div>
+            <p style="font-size:13px;line-height:1.8;color:#4a3a2a;padding-left:44px;">Four unique spaces for every occasion — from intimate Waffle House hire to the Lapa for 160 guests. We make your event seamless.</p>
+          </div>
+          <div class="about-service about-reveal" style="transition-delay:0.2s">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+              <div style="background:rgba(201,151,58,0.12);padding:10px;border-radius:10px;color:var(--gold);flex-shrink:0;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:20px;height:20px;"><path d="M12 5l7 7-7 7M5 5l7 7-7 7" stroke-linecap="round"/></svg>
+              </div>
+              <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--ink);">The Waffle House</h3>
+            </div>
+            <p style="font-size:13px;line-height:1.8;color:#4a3a2a;padding-left:44px;">A dedicated space for the ultimate waffle experience. Sweet or savory, stacked high — these are waffles worth talking about.</p>
+          </div>
+          <div class="about-service about-reveal" style="transition-delay:0.3s">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+              <div style="background:rgba(201,151,58,0.12);padding:10px;border-radius:10px;color:var(--gold);flex-shrink:0;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:20px;height:20px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--ink);">Family &amp; Community</h3>
+            </div>
+            <p style="font-size:13px;line-height:1.8;color:#4a3a2a;padding-left:44px;">Kids' play area, garden seating, and a welcoming atmosphere for all ages. Berlin Bear is a place where the whole family belongs.</p>
+          </div>
+        </div>
+
+      </div><!-- end 3-col grid -->
+
+      <!-- Stats row (from StatCounter component with animated count-up) -->
+      <div id="statsRow" class="grid-4col" style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:72px;">
+        <div class="stat-card about-reveal" style="background:rgba(255,255,255,0.7);backdrop-filter:blur(8px);padding:28px 20px;text-align:center;border-radius:8px;box-shadow:0 4px 24px rgba(14,12,10,0.06);transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 40px rgba(14,12,10,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 24px rgba(14,12,10,0.06)'">
+          <div style="width:48px;height:48px;border-radius:50%;background:rgba(14,12,10,0.05);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;color:var(--gold);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:22px;height:22px;"><circle cx="12" cy="8" r="5"/><path d="M3 21v-1a9 9 0 0 1 18 0v1"/></svg>
+          </div>
+          <div style="font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--ink);"><span class="stat-num" data-target="1000">0</span>+</div>
+          <p style="font-size:12px;color:#888;margin-top:4px;font-family:'Josefin Sans',sans-serif;letter-spacing:0.08em;">Happy Guests</p>
+          <div style="width:24px;height:2px;background:var(--gold);margin:10px auto 0;transition:width 0.3s;"></div>
+        </div>
+        <div class="stat-card about-reveal" style="background:rgba(255,255,255,0.7);backdrop-filter:blur(8px);padding:28px 20px;text-align:center;border-radius:8px;box-shadow:0 4px 24px rgba(14,12,10,0.06);transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 40px rgba(14,12,10,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 24px rgba(14,12,10,0.06)'">
+          <div style="width:48px;height:48px;border-radius:50%;background:rgba(14,12,10,0.05);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;color:var(--gold);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:22px;height:22px;"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div style="font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--ink);"><span class="stat-num" data-target="5">0</span>+</div>
+          <p style="font-size:12px;color:#888;margin-top:4px;font-family:'Josefin Sans',sans-serif;letter-spacing:0.08em;">Years in Ruimsig</p>
+          <div style="width:24px;height:2px;background:var(--gold);margin:10px auto 0;transition:width 0.3s;"></div>
+        </div>
+        <div class="stat-card about-reveal" style="background:rgba(255,255,255,0.7);backdrop-filter:blur(8px);padding:28px 20px;text-align:center;border-radius:8px;box-shadow:0 4px 24px rgba(14,12,10,0.06);transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 40px rgba(14,12,10,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 24px rgba(14,12,10,0.06)'">
+          <div style="width:48px;height:48px;border-radius:50%;background:rgba(14,12,10,0.05);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;color:var(--gold);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:22px;height:22px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div style="font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--ink);"><span class="stat-num" data-target="100">0</span>+</div>
+          <p style="font-size:12px;color:#888;margin-top:4px;font-family:'Josefin Sans',sans-serif;letter-spacing:0.08em;">Events Hosted</p>
+          <div style="width:24px;height:2px;background:var(--gold);margin:10px auto 0;transition:width 0.3s;"></div>
+        </div>
+        <div class="stat-card about-reveal" style="background:rgba(255,255,255,0.7);backdrop-filter:blur(8px);padding:28px 20px;text-align:center;border-radius:8px;box-shadow:0 4px 24px rgba(14,12,10,0.06);transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 40px rgba(14,12,10,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 24px rgba(14,12,10,0.06)'">
+          <div style="width:48px;height:48px;border-radius:50%;background:rgba(14,12,10,0.05);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;color:var(--gold);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:22px;height:22px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div style="font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--ink);"><span class="stat-num" data-target="5">0</span>★</div>
+          <p style="font-size:12px;color:#888;margin-top:4px;font-family:'Josefin Sans',sans-serif;letter-spacing:0.08em;">Average Rating</p>
+          <div style="width:24px;height:2px;background:var(--gold);margin:10px auto 0;transition:width 0.3s;"></div>
+        </div>
+      </div>
+
+      <!-- CTA bar (from component's CTA section) -->
+      <div class="about-reveal" style="margin-top:48px;background:var(--ink);padding:36px 48px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
+        <div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:22px;color:#fff;margin-bottom:6px;">Ready to experience Berlin Bear?</h3>
+          <p style="font-size:14px;color:rgba(255,255,255,0.6);font-family:'Josefin Sans',sans-serif;">Book a table and come see what the fuss is about.</p>
+        </div>
+        <button onclick="openBooking()" class="btn-gold" style="border:none;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:10px;">
+          Book A Table
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+  // ── AboutUsSection animations (IntersectionObserver + count-up) ──────────
+  (function(){
+    // Scroll reveal
+    const style = document.createElement('style');
+    style.textContent = `
+      .about-reveal { opacity:0; transform:translateY(24px); transition:opacity 0.7s ease, transform 0.7s ease; }
+      .about-reveal.visible { opacity:1; transform:translateY(0); }
+      .about-service:hover { transform:translateY(-4px); transition:transform 0.2s ease; }
+      .about-bar.visible { width:96px !important; }
+    `;
+    document.head.appendChild(style);
+
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.about-reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.about-bar').forEach(el => obs.observe(el));
+
+    // Animated count-up for stats (useSpring equivalent)
+    const statsObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        e.target.querySelectorAll('.stat-num').forEach(el => {
+          const target = +el.dataset.target;
+          const duration = 1600;
+          const start = performance.now();
+          function tick(now) {
+            const t = Math.min((now - start) / duration, 1);
+            // ease out cubic
+            const eased = 1 - Math.pow(1 - t, 3);
+            el.textContent = Math.floor(eased * target);
+            if (t < 1) requestAnimationFrame(tick);
+            else el.textContent = target;
+          }
+          requestAnimationFrame(tick);
+        });
+        statsObs.unobserve(e.target);
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    const statsRow = document.getElementById('statsRow');
+    if (statsRow) statsObs.observe(statsRow);
+  })();
+  </script>
+
+  <!-- ══════════════════════════════ FEATURES ══════════════════════════════ -->
+  <section style="background:linear-gradient(-45deg,#1c1510,#2e2318,#3a2c1e,#1c1510);background-size:400% 400%;animation:gradientShift 8s ease infinite;padding:72px 52px;">
+    <div class="grid-4col" style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:48px;text-align:center;">
+      <div>
+        <div style="font-size:32px;margin-bottom:14px;">🧇</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.08em;color:var(--goldlt);margin-bottom:10px;">Legendary Waffles</h3>
+        <div style="width:32px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:0.5;"></div>
+        <p style="font-size:13px;font-family:'Josefin Sans',sans-serif;color:rgba(255,255,255,0.6);line-height:1.8;">Sweet or savory — made fresh, loaded with toppings.</p>
+      </div>
+      <div>
+        <div style="font-size:32px;margin-bottom:14px;">🍺</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.08em;color:var(--goldlt);margin-bottom:10px;">Local Beer on Tap</h3>
+        <div style="width:32px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:0.5;"></div>
+        <p style="font-size:13px;font-family:'Josefin Sans',sans-serif;color:rgba(255,255,255,0.6);line-height:1.8;">Cold craft beer on tap, served at the Lapa bar.</p>
+      </div>
+      <div>
+        <div style="font-size:32px;margin-bottom:14px;">🎉</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.08em;color:var(--goldlt);margin-bottom:10px;">Special Events</h3>
+        <div style="width:32px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:0.5;"></div>
+        <p style="font-size:13px;font-family:'Josefin Sans',sans-serif;color:rgba(255,255,255,0.6);line-height:1.8;">Quiz nights, Sunday Carvery — always something on.</p>
+      </div>
+      <div>
+        <div style="font-size:32px;margin-bottom:14px;">🏡</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.08em;color:var(--goldlt);margin-bottom:10px;">Family Friendly</h3>
+        <div style="width:32px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:0.5;"></div>
+        <p style="font-size:13px;font-family:'Josefin Sans',sans-serif;color:rgba(255,255,255,0.6);line-height:1.8;">Kids' play area, garden seating — room for everyone.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ SPACES ══════════════════════════════ -->
+  <section style="background:var(--cream);padding:96px 52px;">
+    <div style="max-width:1180px;margin:0 auto;">
+      <div class="spaces-reveal" style="text-align:center;margin-bottom:64px;">
+        <p class="label" style="color:var(--pink);margin-bottom:12px;">Explore Our Venue</p>
+        <h2 style="font-size:clamp(28px,4vw,46px);color:var(--ink);">Our Spaces</h2>
+        <div class="ornament" style="max-width:200px;margin:18px auto 0;"><div class="ornament-dot"></div></div>
+      </div>
+
+      <!-- Lapa -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:80px;">
+        <div class="spaces-reveal" style="transition-delay:0.1s;min-height:260px;background:#2e2318;overflow:hidden;">
+          <img src="./BB3.jpg"
+               alt="The Lapa" loading="lazy" style="width:100%;height:420px;object-fit:cover;object-position:center center;"
+               onerror="this.style.display='none';">
+        </div>
+        <div class="spaces-reveal" style="transition-delay:0.25s">
+          <p class="label" style="color:var(--gold);margin-bottom:12px;">Signature Space</p>
+          <h3 style="font-size:36px;color:var(--ink);margin-bottom:18px;">The Lapa</h3>
+          <div style="width:48px;height:2px;background:var(--gold);margin-bottom:22px;"></div>
+          <p style="font-size:15px;line-height:1.9;color:#4a3a2a;margin-bottom:16px;">Our thatched-roof Lapa is the heart of Berlin Bear — a cozy, convivial space with a full bar, pool table, and darts. Perfect for a cold one after work, a casual lunch, or a long Friday night.</p>
+          <p style="font-size:15px;line-height:1.9;color:#4a3a2a;margin-bottom:28px;">Accommodates up to <strong style="color:var(--ink);">160 guests</strong> and fully equipped for private functions.</p>
+          <a href="#functions" class="btn-outline-gold">Book The Lapa</a>
+        </div>
+      </div>
+
+      <!-- Waffle House -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:80px;">
+        <div class="spaces-reveal" style="transition-delay:0.1s">
+          <p class="label" style="color:var(--gold);margin-bottom:12px;">Sweet &amp; Savory</p>
+          <h3 style="font-size:36px;color:var(--ink);margin-bottom:18px;">Waffle House</h3>
+          <div style="width:48px;height:2px;background:var(--gold);margin-bottom:22px;"></div>
+          <p style="font-size:15px;line-height:1.9;color:#4a3a2a;margin-bottom:16px;">Our Waffle House is dedicated to one thing: the perfect waffle. Sweet stacks piled high with cream, berries, and syrup — or savory combinations that redefine what a waffle can be.</p>
+          <p style="font-size:15px;line-height:1.9;color:#4a3a2a;margin-bottom:28px;">Available for private hire for 10–50 guests. Intimate, unique, and utterly delicious.</p>
+          <a href="#" onclick="openMenu('main');return false;" class="btn-outline-gold">View Waffle Menu</a>
+        </div>
+        <div class="spaces-reveal" style="transition-delay:0.25s;min-height:260px;background:#2e2318;overflow:hidden;">
+          <img src="./BB4.jpg"
+               alt="Waffle House" loading="lazy" style="width:100%;height:420px;object-fit:cover;object-position:center center;"
+               onerror="this.style.display='none';">
+        </div>
+      </div>
+
+      <!-- Garden -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+        <div class="spaces-reveal" style="transition-delay:0.1s;min-height:260px;background:#2e2318;overflow:hidden;">
+          <img src="./BB5.jpg"
+               alt="The Garden" loading="lazy" style="width:100%;height:420px;object-fit:cover;object-position:center center;"
+               onerror="this.style.display='none';">
+        </div>
+        <div class="spaces-reveal" style="transition-delay:0.25s">
+          <p class="label" style="color:var(--gold);margin-bottom:12px;">Outdoor Relaxation</p>
+          <h3 style="font-size:36px;color:var(--ink);margin-bottom:18px;">The Garden</h3>
+          <div style="width:48px;height:2px;background:var(--gold);margin-bottom:22px;"></div>
+          <p style="font-size:15px;line-height:1.9;color:#4a3a2a;margin-bottom:16px;">Spacious, shaded, and family-friendly. Our garden is where the whole family can spread out — kids' play area included. Braai facilities on-site for the full outdoor experience.</p>
+          <p style="font-size:15px;line-height:1.9;color:#4a3a2a;margin-bottom:28px;">Garden hire for 30–60 guests. Braai packs from <strong style="color:var(--ink);">R50–R345 per person.</strong></p>
+          <a href="#functions" class="btn-outline-gold">Book The Garden</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <style>
+    .spaces-reveal { opacity:0; transform:translateY(22px); transition:opacity 0.65s cubic-bezier(0.16,1,0.3,1), transform 0.65s cubic-bezier(0.16,1,0.3,1); }
+    .spaces-reveal.visible { opacity:1; transform:translateY(0); }
+  </style>
+  <script>
+    (function(){
+      var o = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ e.target.classList.add('visible'); o.unobserve(e.target); }
+        });
+      },{ threshold:0.05 });
+      document.querySelectorAll('.spaces-reveal').forEach(function(el){ o.observe(el); });
+    })();
+  </script>
+
+  <!-- ══════════════════════════════ EVENTS ══════════════════════════════ -->
+  <section id="events" style="background:var(--parchment);padding:96px 52px;">
+    <div style="max-width:1180px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:64px;">
+        <p class="label" style="color:var(--pink);margin-bottom:12px;">What's On</p>
+        <h2 style="font-size:clamp(28px,4vw,46px);color:var(--ink);">Upcoming Events</h2>
+        <div class="ornament" style="max-width:200px;margin:18px auto 0;"><div class="ornament-dot"></div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;">
+        <div style="background:#f5ede0;border-top:3px solid var(--pink);padding:40px 36px;">
+          <p class="label" style="color:var(--pink);margin-bottom:12px;">Every Thursday · 7:00PM · Free Entry</p>
+          <h3 style="font-size:28px;color:var(--ink);margin-bottom:14px;">Thursday Quiz Night</h3>
+          <div style="width:40px;height:2px;background:var(--gold);margin-bottom:20px;"></div>
+          <p style="font-size:14px;line-height:1.9;color:#4a3a2a;margin-bottom:28px;">Think you're smart? Put it to the test at our weekly quiz night. Teams of up to 6, prizes up for grabs, and cold drinks to fuel your brain. Free entry — doors open from 7pm.</p>
+          <a href="#" onclick="openBooking();return false;" class="btn-pink">Reserve A Table</a>
+        </div>
+        <div style="background:#3a2e22;border-top:3px solid var(--gold);padding:40px 36px;">
+          <p class="label" style="color:var(--goldlt);margin-bottom:12px;">Every Sunday · All Day</p>
+          <h3 style="font-family:'Playfair Display',serif;font-size:28px;color:#fff;margin-bottom:14px;">Sunday Plated Carvery</h3>
+          <div style="width:40px;height:2px;background:var(--gold);margin-bottom:20px;"></div>
+          <p style="font-size:14px;line-height:1.9;color:rgba(255,255,255,0.65);margin-bottom:12px;">The Sunday Carvery is back and better than ever. A full plated roast with all the trimmings — carved fresh and served with love.</p>
+          <p style="font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--goldlt);margin-bottom:28px;">R180 <span style="font-family:'Josefin Sans',sans-serif;font-size:13px;font-weight:400;color:rgba(255,255,255,0.4);">per person</span></p>
+          <a href="#" onclick="openBooking();return false;" class="btn-gold">Book Your Spot</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ MENUS & PLATTERS ══════════════════════════════ -->
+  <section id="menus" style="position:relative;overflow:hidden;">
+    <img id="menus-bg" src="./menus-bg.jpg"
+         alt="Berlin Bear Food" loading="lazy" style="position:absolute;top:-10%;left:0;width:100%;height:120%;object-fit:cover;object-position:center center;will-change:transform;"
+         onerror="this.style.display='none';this.parentNode.style.background='#2e2318';this.parentNode.style.minHeight='200px';">
+    <div style="position:absolute;inset:0;background:rgba(14,12,10,0.75);"></div>
+
+    <div style="position:relative;z-index:1;">
+      <!-- Our Menus -->
+      <div style="padding:96px 52px 64px;text-align:center;">
+        <p class="label" style="color:var(--goldlt);margin-bottom:14px;">Explore Our Food</p>
+        <h2 style="font-size:clamp(28px,4vw,46px);color:#fff;margin-bottom:10px;">Our Menus</h2>
+        <div class="ornament" style="max-width:200px;margin:16px auto 28px;"><div class="ornament-dot"></div></div>
+        <p style="font-size:15px;color:rgba(255,255,255,0.6);max-width:500px;margin:0 auto 44px;line-height:1.9;">From Lapa bistro comfort meals to legendary waffles — there's something for everyone at Berlin Bear.</p>
+        <div style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap;">
+          <button onclick="openMenu('main')" class="btn-gold">Main Menu</button>
+          <button onclick="openMenu('platters')" class="btn-gold">Platters Menu</button>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div style="max-width:600px;margin:0 auto;height:1px;background:rgba(255,255,255,0.12);"></div>
+
+      <!-- Platters & Sharing Boards -->
+      <div style="padding:64px 52px 96px;text-align:center;">
+        <p class="label" style="color:var(--goldlt);margin-bottom:14px;">On The Menu</p>
+        <h2 style="font-size:clamp(34px,5vw,58px);color:#fff;line-height:1.1;margin-bottom:18px;">Platters &amp;<br>Sharing Boards</h2>
+        <div style="width:56px;height:2px;background:var(--gold);margin:0 auto 20px;"></div>
+        <p style="font-size:15px;color:rgba(255,255,255,0.75);max-width:420px;margin:0 auto;line-height:1.8;">Perfect for groups and celebrations. Our signature platters are made to share — ask your waiter about what's on today.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ FUNCTIONS ══════════════════════════════ -->
+  <section id="functions" style="background:var(--cream);padding:96px 52px;">
+    <div style="max-width:1180px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:64px;">
+        <p class="label" style="color:var(--pink);margin-bottom:12px;">Celebrate With Us</p>
+        <h2 style="font-size:clamp(28px,4vw,46px);color:var(--ink);margin-bottom:12px;">Private Functions</h2>
+        <div class="ornament" style="max-width:200px;margin:0 auto 20px;"><div class="ornament-dot"></div></div>
+        <p style="font-size:15px;color:#4a3a2a;max-width:560px;margin:0 auto;line-height:1.9;">From intimate dinners to large-scale corporate events, Berlin Bear has the perfect space. All bookings require a <strong>R1,000 holding deposit.</strong> 10% gratuity applies.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:28px;">
+        <div class="price-card">
+          <h4>The Lapa</h4>
+          <p style="font-size:12px;color:#888;font-family:'Josefin Sans',sans-serif;margin-bottom:18px;">30 – 160 guests · Pool table &amp; full bar</p>
+          <div class="price-row"><span>Tuesday – Thursday</span><span class="amount">R10,000</span></div>
+          <div class="price-row"><span>Friday – Sunday</span><span class="amount">R25,000</span></div>
+          <div class="price-row"><span>Waiter</span><span>R200 / person</span></div>
+          <div class="price-row"><span>Barman</span><span>R200 / person</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Function Room</h4>
+          <p style="font-size:12px;color:#888;font-family:'Josefin Sans',sans-serif;margin-bottom:18px;">120 – 200 guests · Upstairs with full bar</p>
+          <div class="price-row"><span>Tuesday – Thursday</span><span class="amount">R1,500</span></div>
+          <div class="price-row"><span>Friday – Sunday</span><span class="amount">R3,500</span></div>
+          <div class="price-row"><span>Waiter</span><span>R200 / person</span></div>
+          <div class="price-row"><span>Barman</span><span>R200 / person</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Waffle House</h4>
+          <p style="font-size:12px;color:#888;font-family:'Josefin Sans',sans-serif;margin-bottom:18px;">10 – 50 guests · Intimate &amp; unique</p>
+          <div class="price-row"><span>Tuesday – Thursday</span><span class="amount">R1,000</span></div>
+          <div class="price-row"><span>Friday – Sunday</span><span class="amount">R1,500</span></div>
+          <div class="price-row"><span>Waiter</span><span>R100 / person</span></div>
+        </div>
+        <div class="price-card">
+          <h4>Garden &amp; Braai Area</h4>
+          <p style="font-size:12px;color:#888;font-family:'Josefin Sans',sans-serif;margin-bottom:18px;">10 – 60 guests · Braai packs available</p>
+          <div class="price-row"><span>Tuesday – Thursday</span><span class="amount">R1,000</span></div>
+          <div class="price-row"><span>Friday – Sunday</span><span class="amount">R1,500</span></div>
+          <div class="price-row"><span>Braai Packs (pp)</span><span>R50 – R345</span></div>
+          <div class="price-row"><span>Waiter</span><span>R100 / person</span></div>
+        </div>
+      </div>
+      <div style="background:var(--parchment);border-left:3px solid var(--gold);padding:18px 24px;font-size:13px;color:#4a3a2a;line-height:1.8;margin-bottom:40px;">
+        <strong style="color:var(--gold);">Please note:</strong> No outside food or beverages. Guests may bring their own cake or cupcakes. Music/DJ, décor, and photography not included. R1,000 holding deposit required.
+      </div>
+      <div style="text-align:center;">
+        <a href="#" onclick="openBooking();return false;" class="btn-pink">Enquire About Functions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ GALLERY ══════════════════════════════ -->
+  <section id="gallery" style="background:var(--parchment);padding:96px 0;overflow:hidden;">
+    <div style="max-width:1180px;margin:0 auto;padding:0 52px;">
+      <div style="text-align:center;margin-bottom:56px;">
+        <p class="label" style="color:var(--pink);margin-bottom:12px;">Gallery</p>
+        <h2 style="font-size:clamp(28px,4vw,46px);color:var(--ink);">Life at Berlin Bear</h2>
+        <div class="ornament" style="max-width:200px;margin:18px auto 0;"><div class="ornament-dot"></div></div>
+        <p style="font-family:'Josefin Sans',sans-serif;font-size:13px;color:#888;margin-top:14px;letter-spacing:0.06em;">Click any photo to explore</p>
+      </div>
+    </div>
+    <div>
+
+      <style>
+        /* ── GALLERY SCROLLING STRIP ── */
+        @keyframes galleryScroll { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+        .gallery-strip {
+          overflow:hidden;
+          width:100%;
+          margin-bottom:24px;
+        }
+        .gallery-track {
+          display:inline-flex;
+          gap:16px;
+          animation:galleryScroll 40s linear infinite;
+          will-change:transform;
+        }
+        .gallery-track:hover { animation-play-state:paused; }
+        .bb-tile {
+          position:relative;overflow:hidden;
+          width:380px;height:280px;flex-shrink:0;
+          cursor:pointer;border-radius:10px;
+          background:#2e2318;
+        }
+        .bb-tile img {
+          width:100%;height:100%;object-fit:cover;display:block;
+          transition:transform 0.55s cubic-bezier(0.22,1,0.36,1);
+          will-change:transform;
+        }
+        .bb-tile:hover img { transform:scale(1.07); }
+        .bb-tile-overlay {
+          position:absolute;inset:0;
+          background:linear-gradient(to top,rgba(14,12,10,0.72) 0%,transparent 55%);
+          opacity:0;transition:opacity 0.3s ease;
+          display:flex;align-items:flex-end;padding:16px 18px;
+        }
+        .bb-tile:hover .bb-tile-overlay { opacity:1; }
+        .bb-tile-title {
+          font-family:'Playfair Display',serif;font-style:italic;
+          font-size:14px;color:#fff;letter-spacing:0.04em;
+        }
+
+        /* ── MODAL ── */
+        #bbModal {
+          display:none;position:fixed;inset:0;z-index:9999;
+          flex-direction:column;align-items:center;justify-content:center;
+          background:rgba(14,12,10,0.93);backdrop-filter:blur(10px);
+          padding:20px;
+          animation:bbFadeIn 0.25s ease;
+        }
+        #bbModal.active { display:flex; }
+        @keyframes bbFadeIn { from{opacity:0} to{opacity:1} }
+        #bbModalCard {
+          position:relative;background:#161210;border-radius:14px;overflow:hidden;
+          max-width:820px;width:100%;
+          box-shadow:0 40px 100px rgba(0,0,0,0.7);
+          border:1px solid rgba(255,255,255,0.07);
+          animation:bbSlideUp 0.3s cubic-bezier(0.22,1,0.36,1);
+        }
+        @keyframes bbSlideUp { from{transform:translateY(20px);opacity:0} to{transform:translateY(0);opacity:1} }
+        #bbModalImg {
+          width:100%;max-height:62vh;object-fit:contain;
+          display:block;background:#0e0c0a;
+          transition:opacity 0.2s ease;
+        }
+        #bbModalInfo {
+          padding:16px 22px 18px;
+          background:linear-gradient(135deg,rgba(222,25,142,0.05) 0%,rgba(16,13,10,0) 60%);
+          border-top:1px solid rgba(255,255,255,0.05);
+          display:flex;align-items:center;justify-content:space-between;gap:16px;
+        }
+        #bbModalTitle {
+          font-family:'Playfair Display',serif;font-style:italic;
+          font-size:18px;color:#fff;
+        }
+        #bbModalDesc {
+          font-family:'Josefin Sans',sans-serif;
+          font-size:12px;color:rgba(255,255,255,0.45);letter-spacing:0.06em;margin-top:3px;
+        }
+        .bb-modal-nav {
+          display:flex;gap:8px;flex-shrink:0;
+        }
+        .bb-nav-btn {
+          width:36px;height:36px;border-radius:50%;
+          background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);
+          color:#fff;font-size:16px;cursor:pointer;
+          display:flex;align-items:center;justify-content:center;
+          transition:background 0.2s;
+        }
+        .bb-nav-btn:hover { background:rgba(222,25,142,0.3);border-color:var(--pink); }
+        #bbClose {
+          position:absolute;top:12px;right:12px;
+          width:32px;height:32px;border-radius:50%;
+          background:rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.1);
+          color:#fff;font-size:18px;cursor:pointer;
+          display:flex;align-items:center;justify-content:center;
+          transition:background 0.2s;z-index:10;line-height:1;
+        }
+        #bbClose:hover { background:rgba(222,25,142,0.6); }
+
+        /* ── DOCK ── */
+        #bbDock {
+          display:flex;gap:8px;margin-top:14px;
+          max-width:820px;width:100%;
+          overflow-x:auto;padding:4px 2px;
+          scrollbar-width:none;
+        }
+        #bbDock::-webkit-scrollbar { display:none; }
+        .bb-dock-thumb {
+          flex-shrink:0;width:68px;height:50px;border-radius:7px;overflow:hidden;
+          cursor:pointer;border:2px solid transparent;
+          transition:border-color 0.2s,transform 0.2s,opacity 0.2s;
+          opacity:0.5;
+        }
+        .bb-dock-thumb img { width:100%;height:100%;object-fit:cover;display:block; }
+        .bb-dock-thumb:hover { opacity:0.8;transform:translateY(-4px); }
+        .bb-dock-thumb.bb-active { border-color:var(--pink);opacity:1;transform:translateY(-6px); }
+
+        @media(max-width:768px) {
+          .bb-tile { width:300px;height:220px; }
+        }
+      </style>
+
+      <!-- ── Scrolling Gallery Strip ── -->
+      <div class="gallery-strip">
+        <div class="gallery-track">
+          <div class="bb-tile" onclick="bbOpen(0)">
+            <img src="./BB6.jpg" alt="Braai Brootjie" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Braai Brootjie</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(1)">
+            <img src="./BB7.jpg" alt="Waffle Treats" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Waffle Treats</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(2)">
+            <img src="./BB8.jpg" alt="Braai Brootjie" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Braai Brootjie</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(3)">
+            <img src="./BB9.jpg" alt="German Hotdog" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">German Hotdog</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(4)">
+            <img src="./BB10.jpg" alt="Club Sandwich" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Club Sandwich</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(5)">
+            <img src="./BB11.jpg" alt="1kg Ribs" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">1kg Ribs</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(6)">
+            <img src="./BB12.jpg" alt="The Venue" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">The Venue</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(7)">
+            <img src="./BB13.jpg" alt="Good Times" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Good Times</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(8)">
+            <img src="./BB14.jpg" alt="The Bar" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">The Bar</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(9)">
+            <img src="./BB15.jpg" alt="Our Space" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Our Space</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(10)">
+            <img src="./BB16.jpg" alt="Bacon & Cheese Burger" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Bacon & Cheese Burger</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(11)">
+            <img src="./BB17.jpg" alt="Waffle House" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Waffle House</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(12)">
+            <img src="./BB18.jpg" alt="Fully Stocked" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Fully Stocked</span></div>
+          </div>
+          <!-- Duplicate set for seamless loop -->
+          <div class="bb-tile" onclick="bbOpen(0)">
+            <img src="./BB6.jpg" alt="Braai Brootjie" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Braai Brootjie</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(1)">
+            <img src="./BB7.jpg" alt="Waffle Treats" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Waffle Treats</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(2)">
+            <img src="./BB8.jpg" alt="Braai Brootjie" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Braai Brootjie</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(3)">
+            <img src="./BB9.jpg" alt="German Hotdog" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">German Hotdog</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(4)">
+            <img src="./BB10.jpg" alt="Club Sandwich" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Club Sandwich</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(5)">
+            <img src="./BB11.jpg" alt="1kg Ribs" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">1kg Ribs</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(6)">
+            <img src="./BB12.jpg" alt="The Venue" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">The Venue</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(7)">
+            <img src="./BB13.jpg" alt="Good Times" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Good Times</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(8)">
+            <img src="./BB14.jpg" alt="The Bar" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">The Bar</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(9)">
+            <img src="./BB15.jpg" alt="Our Space" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Our Space</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(10)">
+            <img src="./BB16.jpg" alt="Bacon & Cheese Burger" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Bacon & Cheese Burger</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(11)">
+            <img src="./BB17.jpg" alt="Waffle House" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Waffle House</span></div>
+          </div>
+          <div class="bb-tile" onclick="bbOpen(12)">
+            <img src="./BB18.jpg" alt="Fully Stocked" loading="lazy">
+            <div class="bb-tile-overlay"><span class="bb-tile-title">Fully Stocked</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Modal ── -->
+      <div id="bbModal" onclick="bbCheckClose(event)">
+        <div id="bbModalCard">
+          <button id="bbClose" onclick="bbCloseModal()">×</button>
+          <img id="bbModalImg" src="" alt="">
+          <div id="bbModalInfo">
+            <div>
+              <div id="bbModalTitle"></div>
+              <div id="bbModalDesc"></div>
+            </div>
+            <div class="bb-modal-nav">
+              <button class="bb-nav-btn" onclick="bbStep(-1)">&#8592;</button>
+              <button class="bb-nav-btn" onclick="bbStep(1)">&#8594;</button>
+            </div>
+          </div>
+        </div>
+        <div id="bbDock"></div>
+      </div>
+
+      <script>
+        const bbItems = [
+          { url:'./BB6.jpg',  title:'Braai Brootjie',        desc:'A South African classic, done right.' },
+          { url:'./BB7.jpg',  title:'Waffle Treats',          desc:'Cookie & cream waffles, pure comfort.' },
+          { url:'./BB8.jpg',  title:'Braai Brootjie',        desc:'Golden, crispy and packed with flavour.' },
+          { url:'./BB9.jpg',  title:'German Hotdog',          desc:'Authentic flavours from the old country.' },
+          { url:'./BB10.jpg', title:'Club Sandwich',          desc:'Stacked with the good stuff.' },
+          { url:'./BB11.jpg', title:'1kg Ribs',               desc:'A mountain of slow-cooked perfection.' },
+          { url:'./BB12.jpg', title:'The Venue',              desc:'Neon lights, great vibes — Berlin Bear.' },
+          { url:'./BB13.jpg', title:'Good Times',             desc:'Where friends and family gather.' },
+          { url:'./BB14.jpg', title:'The Bar',                desc:'Cold drinks, warm atmosphere.' },
+          { url:'./BB15.jpg', title:'Our Space',              desc:'Ruimsig Country Estate, Gauteng.' },
+          { url:'./BB16.jpg', title:'Bacon & Cheese Burger',  desc:'Juicy, stacked and absolutely worth it.' },
+          { url:'./BB17.jpg', title:'Waffle House',           desc:'Our beloved waffle shack — sweet indulgence.' },
+          { url:'./BB18.jpg', title:'Fully Stocked',          desc:'Your favourite spirits, perfectly poured.' },
+        ];
+        let bbCurrent = 0;
+
+        // Build dock once
+        (function() {
+          const dock = document.getElementById('bbDock');
+          bbItems.forEach((item, i) => {
+            const d = document.createElement('div');
+            d.className = 'bb-dock-thumb' + (i === 0 ? ' bb-active' : '');
+            d.dataset.idx = i;
+            d.innerHTML = '<img src="' + item.url + '" alt="' + item.title + '" loading="lazy">';
+            d.addEventListener('click', function(e) { e.stopPropagation(); bbOpen(+this.dataset.idx); });
+            dock.appendChild(d);
+          });
+        })();
+
+        function bbOpen(index) {
+          bbCurrent = index;
+          bbRefresh(false);
+          document.getElementById('bbModal').classList.add('active');
+          document.body.style.overflow = 'hidden';
+        }
+        function bbCloseModal() {
+          document.getElementById('bbModal').classList.remove('active');
+          document.body.style.overflow = '';
+        }
+        function bbCheckClose(e) {
+          if (e.target === document.getElementById('bbModal')) bbCloseModal();
+        }
+        function bbStep(dir) {
+          bbCurrent = (bbCurrent + dir + bbItems.length) % bbItems.length;
+          bbRefresh(true);
+        }
+        function bbRefresh(animate) {
+          const item = bbItems[bbCurrent];
+          const img = document.getElementById('bbModalImg');
+          if (animate) { img.style.opacity = '0'; }
+          setTimeout(function() {
+            img.src = item.url;
+            img.alt = item.title;
+            img.style.opacity = '1';
+          }, animate ? 150 : 0);
+          document.getElementById('bbModalTitle').textContent = item.title;
+          document.getElementById('bbModalDesc').textContent = item.desc;
+          document.querySelectorAll('.bb-dock-thumb').forEach(function(t) {
+            t.classList.toggle('bb-active', +t.dataset.idx === bbCurrent);
+          });
+          // Scroll active thumb into view
+          const active = document.querySelector('.bb-dock-thumb.bb-active');
+          if (active) active.scrollIntoView({ behavior:'smooth', block:'nearest', inline:'center' });
+        }
+        document.addEventListener('keydown', function(e) {
+          if (!document.getElementById('bbModal').classList.contains('active')) return;
+          if (e.key === 'Escape') bbCloseModal();
+          if (e.key === 'ArrowRight') bbStep(1);
+          if (e.key === 'ArrowLeft') bbStep(-1);
+        });
+      </script>
+
+      <div style="text-align:center;margin-top:44px;padding:0 52px;">
+        <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:#888;">Follow us on <a href="https://facebook.com/profile.php?id=61559974319749" style="color:var(--gold);">Facebook</a> &amp; Instagram for more</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ REVIEWS ══════════════════════════════ -->
+  <style>
+    .t-card {
+      background: #fff;
+      border: 1px solid rgba(201,151,58,0.18);
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 4px 24px rgba(14,12,10,0.07);
+      transition: transform 0.3s cubic-bezier(0.16,1,0.3,1), box-shadow 0.3s ease;
+    }
+    .t-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 48px rgba(14,12,10,0.13), 0 0 0 1px rgba(201,151,58,0.2);
+    }
+    .t-card blockquote { margin:0; padding:0; }
+    .t-card p.t-text {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 14px;
+      line-height: 1.75;
+      color: #5a4a3a;
+      margin: 0 0 24px;
+    }
+    .t-card footer { display:flex; align-items:center; gap:12px; }
+    .t-name {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.04em;
+    }
+    .t-role {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 11px;
+      color: #888;
+      letter-spacing: 0.06em;
+      margin-top: 2px;
+    }
+    .t-stars { color: var(--gold); font-size: 13px; margin-bottom: 14px; letter-spacing: 2px; }
+    .t-avatar {
+      width:44px;height:44px;border-radius:50%;
+      background:#2e2318;color:#c9973a;
+      font-size:14px;font-weight:700;font-family:'Josefin Sans',sans-serif;
+      display:flex;align-items:center;justify-content:center;flex-shrink:0;
+      letter-spacing:0.04em;border:1.5px solid rgba(201,151,58,0.35);
+    }
+    @media(max-width:768px) {
+      .reviews-grid { grid-template-columns:1fr !important; }
+    }
+  </style>
+
+  <section id="reviews" style="background:var(--cream);padding:96px 52px;">
+    <div style="max-width:1180px;margin:0 auto;">
+      <!-- Header -->
+      <div style="text-align:center;margin-bottom:56px;">
+        <div style="display:inline-flex;align-items:center;border:1px solid rgba(201,151,58,0.35);padding:5px 18px;border-radius:999px;margin-bottom:20px;">
+          <span style="font-family:'Josefin Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);">Guest Reviews</span>
+        </div>
+        <h2 style="font-size:clamp(28px,4vw,46px);color:var(--ink);margin-bottom:14px;">What Our Guests Say</h2>
+        <p style="font-size:15px;color:#4a3a2a;max-width:440px;margin:0 auto;line-height:1.8;font-family:'Josefin Sans',sans-serif;">
+          Honest words from the people who matter most — our guests.
+        </p>
+      </div>
+
+      <!-- 3-card grid -->
+      <div class="reviews-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;">
+
+        <div class="t-card" role="listitem">
+          <blockquote>
+            <p class="t-stars">★★★★★</p>
+            <p class="t-text">"We came for dinner and stayed for drinks. The atmosphere is relaxed and the service is excellent."</p>
+            <footer>
+              <div class="t-avatar">MO</div>
+              <div>
+                <div class="t-name">Michael O'Neil</div>
+                <div class="t-role">Regular Guest</div>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+
+        <div class="t-card" role="listitem">
+          <blockquote>
+            <p class="t-stars">★★★★★</p>
+            <p class="t-text">"Best bar and bistro in Ruimsig. Great food, friendly staff, and an awesome vibe."</p>
+            <footer>
+              <div class="t-avatar">AS</div>
+              <div>
+                <div class="t-name">Anna Smith</div>
+                <div class="t-role">Local Resident</div>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+
+        <div class="t-card" role="listitem">
+          <blockquote>
+            <p class="t-stars">★★★★★</p>
+            <p class="t-text">"The waffles are unreal. Sweet, filling, and worth coming back for every single time."</p>
+            <footer>
+              <div class="t-avatar">SJ</div>
+              <div>
+                <div class="t-name">Sam Johnson</div>
+                <div class="t-role">Food Lover</div>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ CONTACT ══════════════════════════════ -->
+  <section id="contact" style="background:#2e2318;padding:96px 52px;">
+    <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;">
+      <div>
+        <p class="label" style="color:var(--pink);margin-bottom:14px;">When We're Open</p>
+        <h3 style="font-size:32px;color:#fff;margin-bottom:36px;">Trading Hours</h3>
+        <div style="border-top:1px solid rgba(255,255,255,0.08);">
+          <div class="hours-row"><span style="font-weight:600;color:#fff;">Tuesday – Thursday</span><span style="color:rgba(255,255,255,0.6);">10:00am – 10:00pm</span></div>
+          <div class="hours-row"><span style="font-weight:600;color:#fff;">Friday – Saturday</span><span style="color:rgba(255,255,255,0.6);">9:00am – 12:00am</span></div>
+          <div class="hours-row"><span style="font-weight:600;color:#fff;">Sunday</span><span style="color:rgba(255,255,255,0.6);">9:00am – 5:00pm</span></div>
+          <div class="hours-row"><span style="font-weight:600;color:rgba(255,255,255,0.35);">Monday</span><span style="color:var(--pink);">Closed</span></div>
+        </div>
+      </div>
+      <div>
+        <p class="label" style="color:var(--pink);margin-bottom:14px;">Get In Touch</p>
+        <h3 style="font-size:32px;color:#fff;margin-bottom:36px;">Find Us</h3>
+        <p style="font-size:14px;color:rgba(255,255,255,0.6);line-height:1.9;margin-bottom:10px;">
+          40 Viljoen Road, Diswilmar AH<br>Ruimsig Country Estate, Gauteng
+        </p>
+        <p style="font-size:14px;color:rgba(255,255,255,0.6);margin-bottom:6px;">
+          <a href="tel:0607881358" style="color:var(--goldlt);">060 788 1358</a> &nbsp;/&nbsp; <a href="tel:0105345995" style="color:var(--goldlt);">010 534 5995</a>
+        </p>
+        <p style="font-size:14px;color:rgba(255,255,255,0.6);margin-bottom:6px;">
+          <a href="mailto:hello@berlinbear.co.za" style="color:var(--goldlt);">hello@berlinbear.co.za</a>
+        </p>
+        <p style="font-size:14px;color:rgba(255,255,255,0.6);margin-bottom:6px;">
+          WhatsApp: <a href="https://wa.me/27736979356" style="color:var(--goldlt);">+27 73 697 9356</a>
+        </p>
+        <iframe
+          src="https://maps.google.com/maps?q=40+Viljoen+Road+Diswilmar+AH+Ruimsig+Gauteng&output=embed"
+          width="100%" height="260"
+          style="border:none;border-radius:8px;margin-top:24px;margin-bottom:36px;display:block;"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Berlin Bear location map"></iframe>
+        <a href="#" onclick="openBooking();return false;" class="btn-pink">Request A Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ FOOTER ══════════════════════════════ -->
+  <footer style="background:var(--dark);padding:60px 52px 40px;border-top:1px solid rgba(201,151,58,0.25);">
+    <div style="max-width:1180px;margin:0 auto;">
+      <!-- Top row: logo + nav links + contact -->
+      <div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:48px;margin-bottom:48px;">
+        <!-- Logo + tagline -->
+        <div>
+          <img src="./BB20.png"
+               alt="Berlin Bear" loading="lazy" style="height:56px;object-fit:contain;filter:brightness(0) invert(1);opacity:0.9;margin-bottom:16px;"
+               onerror="this.style.opacity='0'">
+          <p style="font-family:'Playfair Display',serif;font-style:italic;color:rgba(255,255,255,0.45);font-size:13px;line-height:1.8;">A place worth hibernating at.<br>Ruimsig Country Estate, Gauteng.</p>
+        </div>
+        <!-- Center ornament -->
+        <div style="display:flex;flex-direction:column;align-items:center;gap:8px;padding-top:8px;">
+          <div class="ornament" style="max-width:160px;margin:0;"><div class="ornament-dot"></div></div>
+          <p style="font-family:'Josefin Sans',sans-serif;font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:rgba(255,255,255,0.2);">Est. Ruimsig</p>
+        </div>
+        <!-- Nav + social -->
+        <div style="text-align:right;">
+          <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-weight:600;">Quick Links</p>
+          <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-end;">
+            <a href="#about" style="color:rgba(255,255,255,0.55);font-size:13px;letter-spacing:0.08em;transition:color 0.2s;" onmouseover="this.style.color='var(--goldlt)'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">About</a>
+            <a href="#events" style="color:rgba(255,255,255,0.55);font-size:13px;letter-spacing:0.08em;transition:color 0.2s;" onmouseover="this.style.color='var(--goldlt)'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Events</a>
+            <a href="#gallery" style="color:rgba(255,255,255,0.55);font-size:13px;letter-spacing:0.08em;transition:color 0.2s;" onmouseover="this.style.color='var(--goldlt)'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Gallery</a>
+            <a href="#contact" style="color:rgba(255,255,255,0.55);font-size:13px;letter-spacing:0.08em;transition:color 0.2s;" onmouseover="this.style.color='var(--goldlt)'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Contact</a>
+          </div>
+        </div>
+      </div>
+      <!-- Bottom row: social + copyright -->
+      <div style="border-top:1px solid rgba(255,255,255,0.06);padding-top:28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+        <div style="display:flex;gap:20px;">
+          <a href="https://facebook.com/profile.php?id=61559974319749" style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;transition:color 0.2s;" onmouseover="this.style.color='var(--goldlt)'" onmouseout="this.style.color='rgba(255,255,255,0.4)'">Facebook</a>
+          <a href="https://www.instagram.com/berlinbear_restaurant" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;transition:color 0.2s;" onmouseover="this.style.color='var(--goldlt)'" onmouseout="this.style.color='rgba(255,255,255,0.4)'">Instagram</a>
+          <a href="https://wa.me/27736979356" style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;transition:color 0.2s;" onmouseover="this.style.color='var(--goldlt)'" onmouseout="this.style.color='rgba(255,255,255,0.4)'">WhatsApp</a>
+          <a href="mailto:hello@berlinbear.co.za" style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;transition:color 0.2s;" onmouseover="this.style.color='var(--goldlt)'" onmouseout="this.style.color='rgba(255,255,255,0.4)'">Email</a>
+        </div>
+        <p style="color:rgba(255,255,255,0.2);font-size:11px;letter-spacing:0.06em;">© 2026 Berlin Bear Restaurant &amp; Bar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════ MENU MODAL ══════════════════════════════ -->
+  <div id="menuModal" style="display:none;position:fixed;inset:0;z-index:9999;align-items:center;justify-content:center;padding:16px;">
+    <div onclick="closeMenu()" style="position:absolute;inset:0;background:rgba(0,0,0,0.8);"></div>
+    <div style="position:relative;background:var(--dark);width:100%;max-width:900px;height:90vh;z-index:1;display:flex;flex-direction:column;">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid rgba(201,151,58,0.2);flex-shrink:0;">
+        <div>
+          <p class="label" style="color:var(--gold);font-size:10px;">Berlin Bear</p>
+          <h3 id="menuTitle" style="font-family:'Playfair Display',serif;font-size:20px;color:#fff;margin-top:2px;">Our Menu</h3>
+        </div>
+        <button onclick="closeMenu()" style="background:none;border:none;color:rgba(255,255,255,0.4);font-size:28px;cursor:pointer;line-height:1;padding:4px 8px;">×</button>
+      </div>
+      <div style="flex:1;overflow:hidden;">
+        <iframe id="menuFrame" src="" style="width:100%;height:100%;border:none;"></iframe>
+      </div>
+      <div style="padding:14px 24px;border-top:1px solid rgba(255,255,255,0.06);text-align:center;flex-shrink:0;">
+        <p style="font-size:12px;color:rgba(255,255,255,0.3);font-family:'Josefin Sans',sans-serif;">Having trouble viewing? <a id="menuDirect" href="#" target="_blank" style="color:var(--goldlt);">Open PDF directly</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════ BOOKING MODAL ══════════════════════════════ -->
+  <div id="bookingModal" style="display:none;position:fixed;inset:0;z-index:9999;align-items:center;justify-content:center;padding:16px;">
+    <div onclick="closeBooking()" style="position:absolute;inset:0;background:rgba(0,0,0,0.82);"></div>
+
+    <!-- FeatureCard-inspired outer wrapper with glow + spinning border -->
+    <div style="position:relative;width:100%;max-width:860px;z-index:1;">
+      <!-- Pulsing gold glow -->
+      <div class="booking-glow"></div>
+      <!-- Spinning gradient border ring -->
+      <div class="booking-spin-wrap">
+        <div class="booking-spin-inner"></div>
+      </div>
+      <!-- Inner dark card -->
+      <div class="booking-content">
+        <div id="bookingFormGrid" style="display:grid;grid-template-columns:300px 1fr;">
+
+          <!-- LEFT: highlights panel -->
+          <div id="bookingLeftPanel" style="padding:40px 32px;background:linear-gradient(160deg,rgba(222,25,142,0.07) 0%,rgba(16,14,12,0) 60%);border-right:1px solid rgba(222,25,142,0.12);display:flex;flex-direction:column;justify-content:center;">
+            <p style="font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:16px;font-family:'Josefin Sans',sans-serif;">Berlin Bear</p>
+            <h2 style="font-family:'Playfair Display',serif;font-size:clamp(22px,2.5vw,28px);color:#fff;line-height:1.25;margin-bottom:8px;">Reserve Your<br><em style="color:#f060b0;">Table</em></h2>
+            <div style="width:36px;height:2px;background:var(--pink);margin-bottom:28px;"></div>
+            <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:32px;">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span class="booking-check"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:9px;height:9px;"><path d="M2 6l3 3 5-5"/></svg></span>
+                <span style="font-size:13px;color:rgba(255,255,255,0.75);font-family:'Josefin Sans',sans-serif;">Confirmed within 24 hours</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span class="booking-check"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:9px;height:9px;"><path d="M2 6l3 3 5-5"/></svg></span>
+                <span style="font-size:13px;color:rgba(255,255,255,0.75);font-family:'Josefin Sans',sans-serif;">No deposit required</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span class="booking-check"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:9px;height:9px;"><path d="M2 6l3 3 5-5"/></svg></span>
+                <span style="font-size:13px;color:rgba(255,255,255,0.75);font-family:'Josefin Sans',sans-serif;">Special occasions welcome</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span class="booking-check"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:9px;height:9px;"><path d="M2 6l3 3 5-5"/></svg></span>
+                <span style="font-size:13px;color:rgba(255,255,255,0.75);font-family:'Josefin Sans',sans-serif;">Group bookings available</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span class="booking-check"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:9px;height:9px;"><path d="M2 6l3 3 5-5"/></svg></span>
+                <span style="font-size:13px;color:rgba(255,255,255,0.75);font-family:'Josefin Sans',sans-serif;">Multiple spaces to choose from</span>
+              </div>
+            </div>
+            <div style="border-top:1px solid rgba(222,25,142,0.15);padding-top:20px;">
+              <p style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--pink);margin-bottom:10px;font-weight:600;font-family:'Josefin Sans',sans-serif;">Opening Hours</p>
+              <div style="display:flex;flex-direction:column;gap:5px;">
+                <div style="display:flex;justify-content:space-between;font-size:12px;color:rgba(255,255,255,0.5);font-family:'Josefin Sans',sans-serif;"><span>Tue – Thu</span><span style="color:#f060b0;">10am – 10pm</span></div>
+                <div style="display:flex;justify-content:space-between;font-size:12px;color:rgba(255,255,255,0.5);font-family:'Josefin Sans',sans-serif;"><span>Fri – Sat</span><span style="color:#f060b0;">9am – 12am</span></div>
+                <div style="display:flex;justify-content:space-between;font-size:12px;color:rgba(255,255,255,0.5);font-family:'Josefin Sans',sans-serif;"><span>Sunday</span><span style="color:#f060b0;">9am – 5pm</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: form -->
+          <div style="padding:36px 36px 32px;max-height:90vh;overflow-y:auto;position:relative;">
+            <button onclick="closeBooking()" style="position:absolute;top:18px;right:20px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.5);width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center;transition:all 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.12)';this.style.color='#fff'" onmouseout="this.style.background='rgba(255,255,255,0.06)';this.style.color='rgba(255,255,255,0.5)'">×</button>
+
+            <form id="bookingForm" method="POST" action="mailto:hello@berlinbear.co.za" enctype="text/plain" onsubmit="submitBooking(event)">
+              <p style="font-size:13px;color:rgba(255,255,255,0.4);font-family:'Josefin Sans',sans-serif;margin-bottom:24px;letter-spacing:0.04em;">Fill in your details and we'll confirm your booking within 24 hours.</p>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+                <div class="form-field">
+                  <label>First Name *</label>
+                  <input type="text" name="firstName" required placeholder="Jane">
+                </div>
+                <div class="form-field">
+                  <label>Last Name *</label>
+                  <input type="text" name="lastName" required placeholder="Smith">
+                </div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+                <div class="form-field">
+                  <label>Email *</label>
+                  <input type="email" name="email" required placeholder="jane@email.com">
+                </div>
+                <div class="form-field">
+                  <label>Phone *</label>
+                  <input type="tel" name="phone" required placeholder="060 000 0000">
+                </div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+                <div class="form-field">
+                  <label>Date *</label>
+                  <input type="date" name="date" required id="bbDateInput" onchange="checkMonday(this)">
+                  <p id="bbDateError" style="display:none;font-size:11px;color:#e53e3e;font-family:'Josefin Sans',sans-serif;margin-top:5px;">We're closed on Mondays — please select another day.</p>
+                </div>
+                <div class="form-field">
+                  <label>Time *</label>
+                  <select name="time" required>
+                    <option value="">Select a time</option>
+                    <option>10:00am</option><option>11:00am</option><option>12:00pm</option>
+                    <option>1:00pm</option><option>2:00pm</option><option>3:00pm</option>
+                    <option>4:00pm</option><option>5:00pm</option><option>6:00pm</option>
+                    <option>7:00pm</option><option>8:00pm</option><option>9:00pm</option>
+                  </select>
+                  <p style="font-size:10px;color:rgba(255,255,255,0.35);font-family:'Josefin Sans',sans-serif;margin-top:5px;letter-spacing:0.04em;">Tue–Thu 10am–10pm · Fri–Sat 9am–12am · Sun 9am–5pm · Mon Closed</p>
+                </div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+                <div class="form-field">
+                  <label>Guests *</label>
+                  <select name="guests" required>
+                    <option value="">Select</option>
+                    <option>1</option><option>2</option><option>3</option><option>4</option>
+                    <option>5</option><option>6</option><option>7</option><option>8</option>
+                    <option>9 – 15</option><option>16 – 30</option><option>30+</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label>Occasion</label>
+                  <select name="occasion">
+                    <option value="">General dining</option>
+                    <option>Birthday</option><option>Anniversary</option><option>Date night</option>
+                    <option>Corporate lunch</option><option>Family gathering</option><option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label>Special Requests</label>
+                <textarea name="requests" rows="2" placeholder="Dietary requirements, allergies, high chair needed…"></textarea>
+              </div>
+              <button type="submit" class="btn-booking-submit">Reserve My Table</button>
+            </form>
+
+            <div id="bookingSuccess" style="display:none;padding:48px 20px;text-align:center;">
+              <div style="width:64px;height:64px;border-radius:50%;background:rgba(222,25,142,0.15);border:2px solid var(--pink);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="var(--pink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:28px;height:28px;"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:#fff;margin-bottom:12px;">Request Received!</h3>
+              <p style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.9;margin-bottom:28px;font-family:'Josefin Sans',sans-serif;">We'll confirm your table within 24 hours. See you at Berlin Bear!</p>
+              <button onclick="closeBooking()" class="btn-booking-submit" style="max-width:200px;margin:0 auto;display:block;">Close</button>
+            </div>
+          </div><!-- end right -->
+
+        </div><!-- end grid -->
+      </div><!-- end booking-content -->
+    </div><!-- end outer wrapper -->
+  </div>
+
+  <script>
+    const MENUS = {
+      main:     './Berlin menu .pdf',
+      platters: './Berlin platter menu.pdf'
+    };
+
+    function openMenu(type) {
+      const modal = document.getElementById('menuModal');
+      const frame = document.getElementById('menuFrame');
+      const title = document.getElementById('menuTitle');
+      const link  = document.getElementById('menuDirect');
+      if (!modal || !frame) return;
+      const url = MENUS[type];
+      title.textContent = type === 'platters' ? 'Platters Menu' : 'Main Menu';
+      link.href = url;
+      modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+      const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+      var msg = document.getElementById('menuIframeMsg');
+      if (!msg) {
+        msg = document.createElement('div');
+        msg.id = 'menuIframeMsg';
+        msg.style.cssText = 'flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;padding:32px;text-align:center;';
+        frame.parentNode.appendChild(msg);
+      }
+      if (isMobile) {
+        frame.style.display = 'none';
+        msg.style.display = 'flex';
+        msg.innerHTML = '<p style="color:rgba(255,255,255,0.65);font-family:Josefin Sans,sans-serif;font-size:14px;line-height:1.8;">Tap below to open the menu.</p>'
+          + '<a href="' + url + '" target="_blank" style="display:inline-block;background:var(--gold);color:#1a1209;font-family:Josefin Sans,sans-serif;font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:14px 32px;border-radius:4px;text-decoration:none;">Open Menu PDF</a>';
+      } else {
+        frame.style.display = '';
+        msg.style.display = 'none';
+        try { frame.src = url; } catch(e) {}
+      }
+    }
+    function closeMenu() {
+      const modal = document.getElementById('menuModal');
+      if (!modal) return;
+      modal.style.display = 'none';
+      var frame = document.getElementById('menuFrame');
+      if (frame) { frame.src = ''; frame.style.display = ''; }
+      var msg = document.getElementById('menuIframeMsg');
+      if (msg) msg.style.display = 'none';
+      document.body.style.overflow = '';
+    }
+
+    function openBooking() {
+      var modal = document.getElementById('bookingModal');
+      if (!modal) return;
+      modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+    }
+    function closeBooking() {
+      document.getElementById('bookingModal').style.display = 'none';
+      document.body.style.overflow = '';
+      document.getElementById('bookingForm').style.display = 'block';
+      document.getElementById('bookingSuccess').style.display = 'none';
+      document.getElementById('bookingForm').reset();
+    }
+    function submitBooking(e) {
+      e.preventDefault();
+      const btn = document.querySelector('.btn-booking-submit');
+      const originalText = btn.textContent;
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+
+      const form = document.getElementById('bookingForm');
+      const data = new FormData(form);
+      const body = new URLSearchParams(data).toString();
+
+      fetch('https://formspree.io/f/YOUR_FORM_ID', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json', 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: body
+      })
+      .then(function(res) {
+        if (res.ok) {
+          document.getElementById('bookingForm').style.display = 'none';
+          document.getElementById('bookingSuccess').style.display = 'block';
+        } else {
+          throw new Error('Server error ' + res.status);
+        }
+      })
+      .catch(function() {
+        btn.textContent = originalText;
+        btn.disabled = false;
+        let errDiv = document.getElementById('bookingError');
+        if (!errDiv) {
+          errDiv = document.createElement('div');
+          errDiv.id = 'bookingError';
+          errDiv.style.cssText = 'margin-top:16px;padding:14px 18px;background:rgba(222,25,142,0.1);border:1px solid rgba(222,25,142,0.3);border-radius:8px;font-family:Josefin Sans,sans-serif;font-size:13px;color:#fff;line-height:1.6;';
+          errDiv.innerHTML = '⚠ Something went wrong. Please try again or reach us directly:<br><strong>Call:</strong> <a href="tel:0607881358" style="color:var(--pink);">060 788 1358</a> &nbsp;|&nbsp; <strong>WhatsApp:</strong> <a href="https://wa.me/27736979356" style="color:var(--pink);">+27 73 697 9356</a>';
+          document.getElementById('bookingForm').appendChild(errDiv);
+        } else {
+          errDiv.style.display = 'block';
+        }
+      });
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const btn  = document.getElementById('hamburgerBtn');
+      const isOpen = menu.classList.contains('open');
+      if (isOpen) {
+        menu.classList.remove('open');
+        btn.classList.remove('open');
+        document.body.style.overflow = '';
+        setTimeout(function(){ if (!menu.classList.contains('open')) menu.style.display = 'none'; }, 400);
+      } else {
+        menu.style.display = 'flex';
+        requestAnimationFrame(function(){
+          requestAnimationFrame(function(){
+            menu.classList.add('open');
+            btn.classList.add('open');
+            document.body.style.overflow = 'hidden';
+          });
+        });
+      }
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeMenu(); closeBooking();
+        const menu = document.getElementById('mobileMenu');
+        if (menu.classList.contains('open')) toggleMobileMenu();
+      }
+    });
+
+    // Set min date to today + block Mondays
+    document.addEventListener('DOMContentLoaded', function() {
+      var d = document.getElementById('bbDateInput');
+      if (d) d.min = new Date().toISOString().split('T')[0];
+    });
+    function checkMonday(input) {
+      var err = document.getElementById('bbDateError');
+      if (input.value) {
+        var parts = input.value.split('-');
+        var day = new Date(parts[0], parts[1] - 1, parts[2]).getDay();
+        if (day === 1) {
+          input.value = '';
+          err.style.display = 'block';
+        } else {
+          err.style.display = 'none';
+        }
+      }
+    }
+  </script>
+
+  <!-- ══ WHATSAPP FLOATING BUTTON ══ -->
+  <a href="https://wa.me/27736979356"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     style="
+       position:fixed;
+       bottom:24px;
+       right:24px;
+       z-index:9998;
+       width:56px;
+       height:56px;
+       border-radius:50%;
+       background:#25D366;
+       display:flex;
+       align-items:center;
+       justify-content:center;
+       box-shadow:0 4px 16px rgba(0,0,0,0.25);
+       animation:waPulse 2.4s ease-out infinite;
+       text-decoration:none;
+     "
+     onmouseover="this.style.animationPlayState='paused';this.querySelector('.wa-tip').style.opacity='1';this.querySelector('.wa-tip').style.transform='translateY(0)';"
+     onmouseout="this.style.animationPlayState='running';this.querySelector('.wa-tip').style.opacity='0';this.querySelector('.wa-tip').style.transform='translateY(4px)';">
+    <!-- Tooltip -->
+    <span class="wa-tip" style="
+      position:absolute;
+      bottom:calc(100% + 10px);
+      right:0;
+      background:rgba(0,0,0,0.75);
+      color:#fff;
+      font-family:'Josefin Sans',sans-serif;
+      font-size:11px;
+      font-weight:600;
+      letter-spacing:0.06em;
+      white-space:nowrap;
+      padding:6px 12px;
+      border-radius:4px;
+      opacity:0;
+      transform:translateY(4px);
+      transition:opacity 0.2s,transform 0.2s;
+      pointer-events:none;
+    ">Chat on WhatsApp</span>
+    <!-- WhatsApp SVG icon -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#fff">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- ── MENUS PARALLAX ── -->
+  <script>
+    (function() {
+      var menusBg = document.getElementById('menus-bg');
+      var menusSection = document.getElementById('menus');
+      if (!menusBg || !menusSection) return;
+      var ticking = false;
+      function onScroll() {
+        if (!ticking) {
+          requestAnimationFrame(function() {
+            var rect = menusSection.getBoundingClientRect();
+            var inView = rect.bottom > 0 && rect.top < window.innerHeight;
+            if (inView) {
+              var offset = (window.scrollY - menusSection.offsetTop) * 0.15;
+              menusBg.style.transform = 'translateY(' + offset + 'px)';
+            }
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+  </script>
+
+  <!-- ── HERO PARALLAX ── -->
+  <script>
+    (function() {
+      var heroBg = document.getElementById('hero-bg');
+      if (!heroBg) return;
+      var ticking = false;
+      function onScroll() {
+        if (!ticking) {
+          requestAnimationFrame(function() {
+            var sy = window.scrollY || window.pageYOffset;
+            heroBg.style.transform = 'translateY(' + (sy * 0.35) + 'px)';
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+  </script>
+
+</body>
+</html>
